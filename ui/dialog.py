@@ -1,5 +1,5 @@
 from typing import Optional
-
+from .. import i18n   # adapt the relative path
 from qgis.gui import QgisInterface, QgsExtentGroupBox
 from qgis.PyQt.QtWidgets import (
     QDialog,
