@@ -20,7 +20,7 @@ class Plugin:
         self.plugin_dir = os.path.dirname(__file__)
         self.actions = []
         self.menu = PLUGIN_NAME
-		self.init_translation()
+	self.init_translation()
 
         toolbar = self.iface.addToolBar(PLUGIN_NAME)
         assert toolbar is not None
