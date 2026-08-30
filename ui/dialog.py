@@ -1,5 +1,5 @@
 from typing import Optional
-
+from .. import i18n   # adapt the relative path
 from qgis.gui import QgisInterface, QgsExtentGroupBox
 from qgis.PyQt.QtWidgets import (
     QDialog,
@@ -29,7 +29,7 @@ class Dialog(QDialog):
         layout = QVBoxLayout()
         self.setLayout(layout)
 
-        layout.addWidget(QLabel("Specify the target extent:"))
+        layout.addWidget(QLabel(i18n.tr("Specify the target extent:")))
 
         # QGIS standard extent widget. When a map canvas is provided, the
         # "current map extent" and "draw on canvas" options become available.
@@ -50,7 +50,7 @@ class Dialog(QDialog):
         button_layout = QHBoxLayout()
         layout.addLayout(button_layout)
 
-        self.pushButton_run = QPushButton("Check countries")
+        self.pushButton_run = QPushButton(i18n.tr("Check countries")
         button_layout.addWidget(self.pushButton_run)
 
         self.pushButton_close = QPushButton("Close")
